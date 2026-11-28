@@ -26,4 +26,4 @@ La subred `libreria-publica` es pública porque tiene asociada una tabla de ruta
 https://youtu.be/JPydvb83exc?si=d7SZtiEM0HYqSrIZ
 
 ## Uso de IA
-Se ha utilizado inteligencia artificial como apoyo para resolver dudas sobre la configuración de servicios en AWS (EC2, VPC, Security Groups, Route 53 y AWS Pricing Calculator), preparar comandos de comprobación y estructurar este `README.md`. Toda la configuración en la consola, pruebas, capturas y revisión final han sido ejecutadas y verificadas directamente en el laboratorio.
+Se ha utilizado inteligencia artificial como apoyo para resolver dudas sobre la configuración de servicios en AWS (EC2, VPC, Security Groups, Route 53 y AWS Pricing Calculator), preparar comandos de comprobación y estructurar este `README.md`. Toda la configuración en la consola, pruebas, capturas y revisión final han sido ejecutadas y verificadas directamente en el laboratorio. Respecto a prompts útiles no sabría decir ejemplos pero me ha venido bien para navegar por AWS. Un momento de confusión de la IA fue al cambiar de domicilio que al cambiar la IP dejó de funcionar y no sabia decirme por qué. 
