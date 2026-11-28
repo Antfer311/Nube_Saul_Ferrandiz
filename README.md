@@ -10,8 +10,20 @@ Tras hacer, creo que mal, el calculo del route 53 en el aws calculator el coste 
 ## Diagrama AWS
 Se ha adjuntado una captura de pantalla del diagrama en la carpeta img del repositorio
 
+## Captura B1
+![Imagen VPC](img/imagen_2026-11-25_173338758.png)
+
+## Captura B2
+![Imagen grupo de seguridad](img/imagen_2026-11-25_173217601.png)
+
+## Captura B3
+![Imagen EC2](img/imagen_2026-11-25_173057389.png)
+
 ## Por qué la subred es pública y por qué SSH solo se abre a tu IP
 La subred `libreria-publica` es pública porque tiene asociada una tabla de rutas con una ruta por defecto (`0.0.0.0/0`) hacia el Internet Gateway y las instancias reciben IPv4 pública, lo que permite recibir tráfico web y salir a Internet para instalar paquetes. El puerto SSH (22) se restringe únicamente a la IP pública del alumno para reducir drásticamente la superficie de ataque y evitar intentos automatizados de fuerza bruta o escaneos desde toda Internet.
+
+## Enlace Youtube
+https://youtu.be/JPydvb83exc?si=d7SZtiEM0HYqSrIZ
 
 ## Uso de IA
 Se ha utilizado inteligencia artificial como apoyo para resolver dudas sobre la configuración de servicios en AWS (EC2, VPC, Security Groups, Route 53 y AWS Pricing Calculator), preparar comandos de comprobación y estructurar este `README.md`. Toda la configuración en la consola, pruebas, capturas y revisión final han sido ejecutadas y verificadas directamente en el laboratorio.
